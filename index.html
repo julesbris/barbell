@@ -1604,12 +1604,14 @@ RFlHOEtBTU1NZ0gwcEFBdzFnRDJKQUREY0FQWWpBc0NRQTlpTENBREREbUFmSWdBTVBZQTlpQUF3L0FE
   /* item: [lead, name, rx, chip, maxKey, opts]  rx "P" = main-lift wave; "{n}" = EMOM rounds; opts {nw:no weight box, u:unit} */
   var NW={nw:1},SEC={nw:1,u:"s"};
   var DAYS=[
-    {n:"Day 1",tab:"Strength A",pill:"str",
+    {n:"Day 1",tab:"Strength A",pill:"str",mins:"≈90 min",
      pairs:[
        {tag:"Main lifts · rest 2–3 min",items:[["A1","Barbell Back Squat","P","Squat","squat"],["A2","Barbell Bench Press","P","Push","bench"]]},
        {tag:"Superset",items:[["B1","Barbell Hip Thrust","3 × 8","Glute"],["B2","Barbell Row","3 × 8","Pull"]]},
-       {tag:"Superset",items:[["C1","Face Pull","3 × 15","Rear delt"],["C2","Hanging Leg Raise","3 × 12","Core",null,NW]]}
-     ]},
+       {tag:"Superset",items:[["C1","Incline DB Press","3 × 10","Push"],["C2","Leg Press","3 × 12","Squat"]]},
+       {tag:"Superset",items:[["D1","Face Pull","3 × 15","Rear delt"],["D2","Hanging Leg Raise","3 × 12","Core",null,NW]]}
+     ],
+     cable:[["1","Cable Lateral Raise","3 × 15","Side delt"],["2","Cable Triceps Pushdown","3 × 12","Triceps"],["3","Cable Pull-back","3 × 15","Rear delt"],["4","Cable Shrug","3 × 15","Traps"],["5","Cable Biceps Curl","3 × 12","Biceps"]]},
     {n:"Day 2",tab:"Conditioning A",pill:"cond",
      emom:[["1","KB Swing","{n} × 15","EMOM"],["2","Burpee","{n} × 10","EMOM",null,NW],["3","Row / Bike Cals","{n} × 12","EMOM",null,NW],["4","Goblet Squat","{n} × 12","EMOM"]],
      cardio:{label:"Zone 2 walk",walk:true}},
@@ -1621,12 +1623,14 @@ RFlHOEtBTU1NZ0gwcEFBdzFnRDJKQUREY0FQWWpBc0NRQTlpTENBREREbUFmSWdBTVBZQTlpQUF3L0FE
      ],
      drops:[["1","Cable Lateral Raise","3 × 12","Side delt"],["2","Cable Biceps Curl","3 × 12","Biceps"],["3","Cable Triceps Pushdown","3 × 12","Triceps"],["4","Leg Extension","2 × 15","Quads"]],
      finish:["Suitcase carry — <span class='r'>3 × 30 m / side</span>","Mobility — <span class='r'>10 min</span> 90/90 hips, t-spine rotations, couch stretch, ankle rocks"]},
-    {n:"Day 4",tab:"Strength B",pill:"str",
+    {n:"Day 4",tab:"Strength B",pill:"str",mins:"≈90 min",
      pairs:[
        {tag:"Main lifts · rest 2–3 min",items:[["A1","Deadlift","P","Hinge","deadlift"],["A2","Overhead Press","P","Vert","ohp"]]},
        {tag:"Superset",items:[["B1","Weighted Pull-up","3 × 6","Pull"],["B2","Weighted Dip","3 × 8","Push"]]},
-       {tag:"Superset",items:[["C1","45° Back Extension","3 × 12","Glute"],["C2","Ab-Wheel Rollout","3 × 10","Core",null,NW]]}
-     ]},
+       {tag:"Superset",items:[["C1","Lat Pulldown","3 × 10","Pull"],["C2","Seated DB Shoulder Press","3 × 10","Vert"]]},
+       {tag:"Superset",items:[["D1","45° Back Extension","3 × 12","Glute"],["D2","Ab-Wheel Rollout","3 × 10","Core",null,NW]]}
+     ],
+     cable:[["1","Cable Lateral Raise","3 × 15","Side delt"],["2","Cable Triceps Pushdown","3 × 12","Triceps"],["3","Cable Pull-back","3 × 15","Rear delt"],["4","Cable Shrug","3 × 15","Traps"],["5","Cable Biceps Curl","3 × 12","Biceps"]]},
     {n:"Day 5",tab:"Conditioning B",pill:"cond",
      emom:[["1","DB Thruster","{n} × 10","EMOM"],["2","Renegade Row","{n} × 8","EMOM"],["3","Skipping","{n} × 60","EMOM",null,NW],["4","Ski / Row Cals","{n} × 12","EMOM",null,NW]],
      cardio:{label:"Zone 2 walk",walk:true}},
@@ -1665,11 +1669,11 @@ RFlHOEtBTU1NZ0gwcEFBdzFnRDJKQUREY0FQWWpBc0NRQTlpTENBREREbUFmSWdBTVBZQTlpQUF3L0FE
 
   /* ---------- exercise swapper ---------- */
   var ALT={
-    "Squat":["Barbell Back Squat","Front Squat","Safety-Bar Squat","Bulgarian Split Squat","DB Step-up","Reverse Lunge","Single-Leg Box Squat"],
-    "Push":["Barbell Bench Press","Close-Grip Bench Press","Weighted Dip","Single-Arm Landmine Press","1-Arm DB Bench Press","Incline DB Press"],
+    "Squat":["Barbell Back Squat","Leg Press","Hack Squat","Front Squat","Safety-Bar Squat","Bulgarian Split Squat","DB Step-up","Reverse Lunge","Single-Leg Box Squat"],
+    "Push":["Barbell Bench Press","Incline DB Press","Close-Grip Bench Press","Weighted Dip","Single-Arm Landmine Press","1-Arm DB Bench Press","Machine Chest Press"],
     "Hinge":["Deadlift","Trap-Bar Deadlift","Romanian Deadlift","Single-Leg RDL","Kickstand RDL"],
     "Vert":["Overhead Press","Push Press","Half-Kneeling 1-Arm DB Press","Single-Arm Lat Pulldown","Seated DB Shoulder Press"],
-    "Pull":["Barbell Row","Weighted Pull-up","1-Arm DB Row","Chest-Supported Row","Single-Arm Cable Row","Pull-up"],
+    "Pull":["Barbell Row","Lat Pulldown","Weighted Pull-up","1-Arm DB Row","Chest-Supported Row","Single-Arm Cable Row","Pull-up"],
     "Glute":["Barbell Hip Thrust","B-Stance Hip Thrust","45° Back Extension","Single-Leg Hip Thrust","Glute Machine","Cable Kickback"],
     "Core":["Hanging Leg Raise","Ab-Wheel Rollout","Copenhagen Plank","Side Plank","Pallof Press","Dead Bug"],
     "Tendon":["Tibialis Raise","Single-Leg Calf Raise","Spanish Squat Hold","Isometric Wall Sit"],
@@ -1691,6 +1695,7 @@ RFlHOEtBTU1NZ0gwcEFBdzFnRDJKQUREY0FQWWpBc0NRQTlpTENBREREbUFmSWdBTVBZQTlpQUF3L0FE
     (d.pairs||[]).forEach(function(p){g.push({pre:"",items:p.items});});
     if(d.emom)g.push({pre:"em",items:d.emom});
     if(d.drops)g.push({pre:"dr",items:d.drops});
+    if(d.cable)g.push({pre:"cb",items:d.cable});
     return g;
   }
   function effItem(di,it,pre){
@@ -1793,7 +1798,7 @@ RFlHOEtBTU1NZ0gwcEFBdzFnRDJKQUREY0FQWWpBc0NRQTlpTENBREREbUFmSWdBTVBZQTlpQUF3L0FE
     LOG=readLog(WEEK,cur);
     document.getElementById("hy_sessTitle").textContent=d.n+" · "+d.tab;
     var pc=PILL[d.pill];
-    document.getElementById("hy_sessPill").innerHTML='<span class="pill '+pc[0]+'">'+pc[1]+'</span>';
+    document.getElementById("hy_sessPill").innerHTML='<span class="pill '+pc[0]+'">'+pc[1]+'</span>'+(d.mins?' <span class="opt">'+d.mins+'</span>':'');
     updateBadge();
 
     var h="";
@@ -1810,6 +1815,11 @@ RFlHOEtBTU1NZ0gwcEFBdzFnRDJKQUREY0FQWWpBc0NRQTlpTENBREREbUFmSWdBTVBZQTlpQUF3L0FE
     if(d.drops){
       h+='<div class="pair"><div class="pairtag">Drop sets · last set: strip ~25%, rep out, strip again</div>';
       d.drops.forEach(function(it0){var it=effItem(cur,it0,"dr");h+=exRow(it,"dr"+it0[0])+logBlock(it);});
+      h+='</div>';
+    }
+    if(d.cable){
+      h+='<div class="pair"><div class="pairtag">Cable finisher · circuit, short rest</div>';
+      d.cable.forEach(function(it0){var it=effItem(cur,it0,"cb");h+=exRow(it,"cb"+it0[0])+logBlock(it);});
       h+='</div>';
     }
     if(d.finish){
